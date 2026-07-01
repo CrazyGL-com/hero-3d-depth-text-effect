@@ -1,0 +1,2 @@
+crazygl-hero[data-crazygl="3d-depth-text-effect"] crazygl-content { position: absolute; inset: 0; z-index: 1; display: grid; place-items: center; padding: 24px; perspective: 900px; }
+crazygl-hero[data-crazygl="3d-depth-text-effect"] .crazygl-d3d-h { line-height: 1; letter-spacing: -0.04em; transform-origin: 50% 50%; transform-style: preserve-3d; transition: transform 140ms ease-out; will-change: transform; }

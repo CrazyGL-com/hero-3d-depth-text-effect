@@ -1,0 +1,149 @@
+{
+  "name": "3D Depth Text",
+  "slug": "3d-depth-text-effect",
+  "version": 1,
+  "description": "Heading extruded with stacked text-shadow layers \u2014 a faux-3D effect with a slow camera-style tilt that follows the cursor.",
+  "dependencies": [],
+  "authorName": "@ybouane",
+  "authorUrl": "https://x.com/ybouane",
+  "tags": [
+    "3d",
+    "depth",
+    "typography"
+  ],
+  "category": "Typography",
+  "featured": false,
+  "dateCreated": 1781222400000,
+  "poster": "/images/heroes/3d-depth-text-effect.png",
+  "install": {
+    "package": "@crazygl/hero-3d-depth-text-effect"
+  },
+  "config": {
+    "managedWidth": true,
+    "innerWidth": 1200,
+    "managedHeight": true,
+    "defaultHeight": 720,
+    "styleInheritance": "none",
+    "usesCanvas": false,
+    "usesWebGL": false,
+    "usesThree": false,
+    "pointerTracking": true,
+    "resizeTracking": true,
+    "scrollTracking": false,
+    "supportsImages": false,
+    "supportsTransparency": true,
+    "interactive": true,
+    "supportsFontCustomization": true,
+    "interactivityModes": [
+      "pointer"
+    ],
+    "interactivity": "pointer"
+  },
+  "customizer": {
+    "sections": [
+      {
+        "label": "Content",
+        "fields": [
+          {
+            "id": "heading",
+            "label": "Heading",
+            "type": "text",
+            "default": "DEEP"
+          }
+        ]
+      },
+      {
+        "label": "Extrusion",
+        "fields": [
+          {
+            "id": "depthLayers",
+            "label": "Depth layers",
+            "type": "slider",
+            "default": 22,
+            "min": 4,
+            "max": 60,
+            "step": 1
+          },
+          {
+            "id": "depthSpacing",
+            "label": "Layer spacing (px)",
+            "type": "slider",
+            "default": 2,
+            "min": 0.5,
+            "max": 8,
+            "step": 0.5,
+            "unit": "px"
+          },
+          {
+            "id": "tiltStrength",
+            "label": "Tilt strength",
+            "type": "slider",
+            "default": 12,
+            "min": 0,
+            "max": 30,
+            "step": 1
+          }
+        ]
+      },
+      {
+        "label": "Typography",
+        "fields": [
+          {
+            "id": "faceColor",
+            "label": "Face colour",
+            "type": "color",
+            "default": "#ffffff"
+          },
+          {
+            "id": "sideColor",
+            "label": "Side colour",
+            "type": "color",
+            "default": "#5b8def"
+          },
+          {
+            "id": "fontSize",
+            "label": "Font size",
+            "type": "slider",
+            "default": 220,
+            "min": 40,
+            "max": 360,
+            "step": 1,
+            "unit": "px"
+          },
+          {
+            "id": "headingFontFamily",
+            "label": "Font",
+            "type": "font",
+            "default": "Inter"
+          },
+          {
+            "id": "headingFontWeight",
+            "label": "Weight",
+            "type": "slider",
+            "default": 900,
+            "min": 100,
+            "max": 900,
+            "step": 100
+          }
+        ]
+      },
+      {
+        "label": "Backdrop",
+        "fields": [
+          {
+            "id": "transparentBackground",
+            "label": "Transparent background",
+            "type": "toggle",
+            "default": false
+          },
+          {
+            "id": "bgColor",
+            "label": "Background",
+            "type": "color",
+            "default": "#0a0c14"
+          }
+        ]
+      }
+    ]
+  }
+}
