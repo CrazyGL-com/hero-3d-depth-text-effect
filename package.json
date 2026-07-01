@@ -1,7 +1,7 @@
 {
 	"name": "@crazygl/hero-3d-depth-text-effect",
-	"version": "0.1.0",
-	"description": "3D Depth Text — 3D depth text effect",
+	"version": "0.1.1",
+	"description": "3D Depth Text — Heading extruded with stacked text-shadow layers — a faux-3D effect with a slow camera-style tilt that follows the cursor. A customizable CrazyGL animated hero section — WebGL, React, drop-in.",
 	"type": "module",
 	"main": "./dist/index.js",
 	"module": "./dist/index.js",
@@ -21,7 +21,7 @@
 		"LICENSE"
 	],
 	"dependencies": {
-		"@crazygl/core": "^0.1.0"
+		"@crazygl/core": "^0.1.1"
 	},
 	"peerDependencies": {
 		"react": ">=18",
@@ -36,5 +36,27 @@
 	},
 	"publishConfig": {
 		"access": "public"
+	},
+	"keywords": [
+		"3d",
+		"depth",
+		"typography",
+		"3d-depth-text-effect",
+		"crazygl",
+		"hero",
+		"hero-section",
+		"webgl",
+		"react",
+		"animation",
+		"ui",
+		"landing-page",
+		"interactive",
+		"frontend",
+		"component",
+		"canvas",
+		"three"
+	],
+	"bugs": {
+		"url": "https://github.com/crazygl-com/hero-3d-depth-text-effect/issues"
 	}
 }

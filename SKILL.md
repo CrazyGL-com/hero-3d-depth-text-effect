@@ -3,7 +3,7 @@ name: 3d-depth-text-effect
 description: "Heading extruded with stacked text-shadow layers — a faux-3D effect with a slow camera-style tilt that follows the cursor."
 metadata:
   author: "@ybouane"
-  version: "0.1.0"
+  version: "0.1.1"
 ---
 
 ## How To Use This Skill
